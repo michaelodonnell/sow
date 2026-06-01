@@ -1,0 +1,17 @@
+export const Colors = {
+  forest:  '#2D6A4F',
+  leaf:    '#40916C',
+  sage:    '#52B788',
+  mint:    '#B7E4C7',
+  cream:   '#FAFDF7',
+  earth:   '#8B5E3C',
+  bark:    '#5C4033',
+  sky:     '#E8F5E9',
+  white:   '#FFFFFF',
+  text:    '#1B2B1D',
+  muted:   '#6B7C6D',
+  border:  '#D4EAD8',
+  tabBar:  '#FFFFFF',
+  tabActive: '#2D6A4F',
+  tabInactive: '#9BB09E',
+} as const;
